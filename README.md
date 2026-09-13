@@ -1,2 +1,2 @@
 # HtmlApps
-Small single page html utility applications
+Small single page HTML applications
